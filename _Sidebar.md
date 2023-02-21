@@ -1,2 +1,2 @@
-**Guidelines**
+**Guides**
 * [[Asking Technical Questions]]
