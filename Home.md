@@ -1,4 +1,4 @@
-Welcome to the jointjs wiki!
+Welcome to the **JointJS** wiki!
 
 You can find us at [jointjs.com](https://www.jointjs.com/).
 
